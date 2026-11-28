@@ -141,6 +141,10 @@
     gap: 6px;
 }
 
+.page-status {
+    display: none;
+}
+
 .page-button {
     min-width: 42px;
     min-height: 38px;
@@ -175,6 +179,30 @@
 }
 
 @media (max-width: 640px) {
+    .pagination {
+        width: 100%;
+        min-width: 0;
+        justify-content: space-between;
+        gap: 6px;
+    }
+
+    .page-button:not(.page-number) {
+        min-width: 0;
+        padding-inline: 0.5rem;
+        font-size: 0.8rem;
+    }
+
+    .page-numbers {
+        display: none;
+    }
+
+    .page-status {
+        display: block;
+        flex: 1;
+        text-align: center;
+        white-space: nowrap;
+    }
+
     .history-item {
         display: grid;
         grid-template-columns: 32px minmax(0, 1fr) auto;

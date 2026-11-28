@@ -2,6 +2,7 @@ import { CommonModule } from '@angular/common';
 import { Component, EventEmitter, Input, OnChanges, Output, SimpleChanges } from '@angular/core';
 
 import { Spending } from '../../models/spending.model';
+import { getPageNumbers } from '../../utils/pagination.utils';
 
 @Component({
     selector: 'app-spending-list',
@@ -28,7 +29,7 @@ export class SpendingListComponent implements OnChanges {
     }
 
     protected get pageNumbers(): number[] {
-        return Array.from({ length: this.totalPages }, (_, index) => index + 1);
+        return getPageNumbers(this.currentPage, this.totalPages);
     }
 
     ngOnChanges(changes: SimpleChanges): void {

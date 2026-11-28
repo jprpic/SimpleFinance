@@ -1,6 +1,7 @@
 import { Component, EventEmitter, Input, OnChanges, Output, SimpleChanges } from '@angular/core';
 
 import { SavingsCategory, SavingsTransaction } from '../../../models/savings.model';
+import { getPageNumbers } from '../../../utils/pagination.utils';
 
 @Component({
     selector: 'app-savings-history',
@@ -21,7 +22,7 @@ export class SavingsHistoryComponent implements OnChanges {
         const startIndex = (this.currentPage - 1) * this.pageSize;
         return this.transactions.slice(startIndex, startIndex + this.pageSize);
     }
-    protected get pageNumbers(): number[] { return Array.from({ length: this.totalPages }, (_, index) => index + 1); }
+    protected get pageNumbers(): number[] { return getPageNumbers(this.currentPage, this.totalPages); }
 
     ngOnChanges(changes: SimpleChanges): void {
         if (changes['transactions']) this.currentPage = 1;

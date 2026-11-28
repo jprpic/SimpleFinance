@@ -31,6 +31,7 @@
                 [attr.aria-current]="page === currentPage ? 'page' : null" (click)="goToPage(page)">{{ page }}</button>
             }
         </div>
+        <span class="page-status" aria-live="polite">Page {{ currentPage }} of {{ totalPages }}</span>
         <button type="button" class="page-button" [disabled]="currentPage === totalPages"
             (click)="goToNextPage()">Next</button>
     </nav>
