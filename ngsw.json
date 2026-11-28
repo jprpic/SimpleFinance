@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1789309546765,
+  "timestamp": 1795884743585,
   "index": "https://jprpic.github.io/SimpleFinance/index.html",
   "assetGroups": [
     {
@@ -13,7 +13,7 @@
       "urls": [
         "https://jprpic.github.io/SimpleFinance/favicon.ico",
         "https://jprpic.github.io/SimpleFinance/index.html",
-        "https://jprpic.github.io/SimpleFinance/main-DFNRSMBY.js",
+        "https://jprpic.github.io/SimpleFinance/main-6V4T4D6X.js",
         "https://jprpic.github.io/SimpleFinance/manifest.webmanifest",
         "https://jprpic.github.io/SimpleFinance/styles-PCVCRX7X.css"
       ],
@@ -50,8 +50,8 @@
     "https://jprpic.github.io/SimpleFinance/icons/icon-512x512.png": "4f6fae3eda6b0cc491fb71cc2e7a5ea0f6c8035c",
     "https://jprpic.github.io/SimpleFinance/icons/icon-72x72.png": "684a32b4087451a6ffa400550cf20d2bd4fc8986",
     "https://jprpic.github.io/SimpleFinance/icons/icon-96x96.png": "1161324950d048a7fea1ad1aaef6ac27136bd275",
-    "https://jprpic.github.io/SimpleFinance/index.html": "684b2207e963fefb163c16bb296978803ecbb417",
-    "https://jprpic.github.io/SimpleFinance/main-DFNRSMBY.js": "07697489aa2d550975e836df6cf0d5efb356ad37",
+    "https://jprpic.github.io/SimpleFinance/index.html": "2c66b7e8223654e6408c84aff4ea01da8cbe9850",
+    "https://jprpic.github.io/SimpleFinance/main-6V4T4D6X.js": "c865f97aaa112fbf3fffffc0806fda89668623a5",
     "https://jprpic.github.io/SimpleFinance/manifest.webmanifest": "606fde057d664eaf15c676f03bc800b81ed68098",
     "https://jprpic.github.io/SimpleFinance/styles-PCVCRX7X.css": "1680fc8c5f7452e717597d02a6c7d812b9da33ec"
   },
